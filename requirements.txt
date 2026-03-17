@@ -1,0 +1,10 @@
+streamlit
+torch
+timm
+torchvision
+numpy
+pillow
+scikit-learn
+xgboost
+python-dotenv
+huggingface-hub
